@@ -22,7 +22,7 @@ To provide core functionality, we request the following permissions:
     • Storage/Files: Required to save your exported JSON tree files to your device.
 5. Data Sharing & Third Parties
     • No Sale of Data: We never sell, rent, or trade your personal data.
-    • Third-Party Services: We use Google Play Services for app distribution and basic analytics. These services may collect information as outlined in the Google Privacy Policy.
+    • Third-Party Services: We use Apple Store and Google Play Services for app distribution and basic analytics. These services may collect information as outlined in the Google Privacy Policy.
 6. Data Retention & Deletion
     • User Control: You can delete your data at any time by deleting individual entries or the app itself.
     • Account Deletion: Since the app operates locally without a mandatory cloud account, "deleting your account" is as simple as clearing the app's storage in your device settings.
@@ -33,5 +33,5 @@ We believe in your right to your data. XDFamily includes a JSON export feature, 
 Our apps (specifically ReadCompApp and KomKal) are intended for a general audience. We do not knowingly collect personal information from children under 13.
 9. Contact Us
 For any questions regarding this policy or your data, please contact:
-Developer Name: Wanaku Verdzekov/ID: 8878417350518836748
+Developer Name: Kenn Komtanghi aka Wanaku Verdzekov/ID: 8878417350518836748
 Email: kenn.wanaku@gmail.com
