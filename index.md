@@ -1,6 +1,9 @@
 Privacy Policy: Wan Developer Apps
 Last Updated: February 27, 2026
 Effective Date: February 27, 2026
+
+See also our [Terms of Use](terms.html).
+
 1. Introduction
 This Privacy Policy applies to the XDFamily Tree App, KomKal, and ReadCompApp (collectively, "the Apps"). We respect your privacy and are committed to protecting the personal data of our users. This document explains what information is collected, how it is stored, and your rights regarding that data.
 2. Information We Collect
